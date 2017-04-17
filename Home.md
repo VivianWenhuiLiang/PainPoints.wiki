@@ -42,3 +42,12 @@ class MyCode {
     }
 }
 ```
+
+# int cannot be converted to boolean
+## missing a = in comparasion
+```java
+int a = 0;
+if (a = 0) { // should be ==. Use [Yoda conditions](https://en.wikipedia.org/wiki/Yoda_conditions) to avoid this. i.e. 0 == i. 
+    System.out.println("a == 0");
+}
+```
