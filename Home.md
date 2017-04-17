@@ -1,0 +1,44 @@
+This WIKI documents errors I have seen, and mistakes I have made. 
+
+***
+# illegal start of expression
+## A method is defined inside another
+```java
+public class MyCode {
+    public static void main (String[] args) throws java.lang.Exception {
+       public boolean matchLeftOrRight(String str) { // cannot define method matchLeftOrRight inside main method. Move it out!
+           for(int i=0,j=str.lenght()-1;i<j;i++,j--) {
+               if(str.charAt(i)!=strcharAt(j)) {
+                   return false;
+               }
+               return true;
+           }
+       }
+       matchLeftOrRight("ada");
+    }
+}
+```
+
+# cannot find symbol
+## typo on the variable or method name
+```java
+for (int i=0, j = str.lenght() - 1; i < j; i++, j--){} // lenght is a typo of length
+```
+## calling length() method on an array
+```java
+for(int i = 0; i < args.length(); i++) {} // Array arr does not have a method length(). It has a length property. Change to "args.length"!
+```
+
+# non-static method cannot be referenced from a static context
+## Calling non-static method from a static method
+```java
+class MyCode {
+    public void hello() {
+        System.out.println("Hello");
+    }
+
+    public static void main (String[] args) {
+       hello(); // make hello static, or use MyCode object to call hello.i.e. MyCode mc = new MyCode(); mc.hello();
+    }
+}
+```
