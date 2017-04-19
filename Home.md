@@ -68,4 +68,4 @@ public enum element{
       element(char ch){//element(int ch)
           this.ch=ch;
       }
-      
+```     
