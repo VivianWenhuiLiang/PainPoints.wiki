@@ -1,9 +1,9 @@
 This WIKI documents errors I have seen, and mistakes I have made. 
 
 ***
-# illegal start of expression
-## A method is defined inside another
-```java
+# illegal start of expression//#error message
+## A method is defined inside another//##explaination 
+```java//code
 public class MyCode {
     public static void main (String[] args) throws java.lang.Exception {
        public boolean matchLeftOrRight(String str) { // cannot define method matchLeftOrRight inside main method. Move it out!
@@ -42,6 +42,13 @@ class MyCode {
     }
 }
 ```
+## use class name to call a non-static method
+```java
+if(String.charAt(i)=='L'){//should use String's object to call non-static method
+    numberL++;
+}
+```
+
 
 # int cannot be converted to boolean
 ## missing a = in comparasion
