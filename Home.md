@@ -59,7 +59,7 @@ if (a = 0) { // should be ==. Use [Yoda conditions](https://en.wikipedia.org/wik
 }
 ```
 
-#The constructor PushingBox.element(int) is undefined
+# The constructor PushingBox.element(int) is undefined
 ## enum's objects are int
 ````java
 public enum element{
