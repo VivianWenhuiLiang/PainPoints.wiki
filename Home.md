@@ -58,3 +58,14 @@ if (a = 0) { // should be ==. Use [Yoda conditions](https://en.wikipedia.org/wik
     System.out.println("a == 0");
 }
 ```
+
+#The constructor PushingBox.element(int) is undefined
+## enum's objects are int
+````java
+public enum element{
+    BLANK(0),PLAY(1),BOX(2),DESTINATION(3),OBSTACLE(4);
+      char ch;//int ch
+      element(char ch){//element(int ch)
+          this.ch=ch;
+      }
+      
