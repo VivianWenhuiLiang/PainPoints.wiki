@@ -69,3 +69,16 @@ public enum element{
           this.ch=ch;
       }
 ```     
+
+# This method must return a result of type PushingBox.Element
+## if input n is IllegalArgumentException
+````java
+public static Element fromInt(int n) {
+            for (Element e : Element.values()) {
+                if (n == e.getEl()) {
+                    return e;
+                }
+            }
+        //throw new IllegalArgumentException("Invalid element value: " + n);
+        //}
+```
