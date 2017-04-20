@@ -82,3 +82,23 @@ public static Element fromInt(int n) {
         //throw new IllegalArgumentException("Invalid element value: " + n);
         //}
 ```
+# The left_hand side of an assignment must be a variable
+## String is immutable，should use StringBuilder
+````java
+public void reverseWords(String str,int start,int end){//StringBuilder 
+        for(int i=start,j=end-1;i<end;i++,j--){
+          char temp=str.charAt(i);  //String is immutable
+          str.charAt(i)=str.charAt(j);
+          str.charAt(j)=temp;
+```
+## sb.setCharAt(int index,char a )
+````java
+ public void reverseWords(String str,int start,int end){
+        StringBuilder sb=new StringBuilder(str);
+        for(int i=start,j=end-1;i<end;i++,j--){
+          char temp=sb.charAt(i);
+          sb.setCharAt(i)=sb.charAt(j);//sb.setCharAt(i,sb.charAt(j));
+          sb.setCharAt(j)=temp;//sb.setCharAt(j,temp);
+          
+        }
+```
